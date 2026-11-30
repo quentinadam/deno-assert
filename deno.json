@@ -1,14 +1,25 @@
 {
   "name": "@quentinadam/assert",
   "version": "0.1.18",
-  "description": "A simple assertion function",
+  "description": "Assertion functions for runtime checks and tests",
   "license": "MIT",
   "author": "Quentin Adam",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/quentinadam/deno-assert.git"
   },
-  "exports": "./src/mod.ts",
+  "exports": {
+    ".": "./src/mod.ts",
+    "./assert": "./src/assert.ts",
+    "./assert-equals": "./src/assertEquals.ts",
+    "./assertion-error": "./src/AssertionError.ts",
+    "./assert-not-equals": "./src/assertNotEquals.ts",
+    "./assert-rejects": "./src/assertRejects.ts",
+    "./assert-string-includes": "./src/assertStringIncludes.ts",
+    "./assert-throws": "./src/assertThrows.ts",
+    "./error-class": "./src/ErrorClass.ts",
+    "./error-expectation": "./src/ErrorExpectation.ts"
+  },
   "fmt": {
     "singleQuote": true,
     "lineWidth": 120
