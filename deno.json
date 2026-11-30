@@ -29,6 +29,6 @@
     "noImplicitReturns": true
   },
   "imports": {
-    "typescript": "npm:typescript@^6.0.2"
+    "typescript": "npm:typescript@^7.0.2"
   }
 }
