@@ -1,6 +1,6 @@
 {
   "name": "@quentinadam/assert",
-  "version": "0.1.19",
+  "version": "0.1.20",
   "description": "Assertion functions for runtime checks and tests",
   "license": "MIT",
   "author": "Quentin Adam",
